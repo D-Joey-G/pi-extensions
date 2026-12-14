@@ -1,7 +1,7 @@
 ---
 name: review
 description: Strict review of a diff, branch or files. Findings with evidence and a verdict. Changes nothing.
-model: claude-bridge/claude-opus-5-5:high
+model: openai/gpt-6.3-astra:high
 readOnly: true
 skills: [thermo-nuclear-code-quality-review, code-principles, test-audit]
 ---
